@@ -23,8 +23,6 @@ BAUD_RATE = "921600"
 # Structure: list of (group_label, [(display_name, manifest_path), ...])
 FIRMWARE_OPTIONS = [
     ("Main Releases", [
-        # hidden: not yet released
-        # ("GLORB 0.15.4-2.0-b0", "bin/GLORB_0_15_4-2_0-b0/manifest.json"),
         ("GLORB 0.14.4-1.3", "bin/GLORB_0_14_4-1_3/manifest_gma_83.json"),
         ("GLORB 0.14.4-1.2", "bin/GLORB_0_14_4-1_2/manifest_gma_83.json"),
         ("GLORB 0.14.4-1.1", "bin/GLORB_0_14_4-1_1/manifest_gma_83.json"),
@@ -35,8 +33,6 @@ FIRMWARE_OPTIONS = [
         ("GLORB 0.14.4-1.0 (sph_81)", "bin/GLORB_0_14_4-1_0/manifest_sph_81.json"),
     ]),
     ("Debug Builds", [
-        # hidden: not yet released
-        # ("GLORB 0.15.4-2.0-b0 (Debug)", "bin/GLORB_0_15_4-2_0-b0/manifest_debug.json"),
         ("GLORB 0.14.4-1.3 (Debug)", "bin/GLORB_0_14_4-1_3/manifest_gma_83_debug.json"),
         ("GLORB 0.14.4-1.2 (Debug)", "bin/GLORB_0_14_4-1_2/manifest_gma_83_debug.json"),
     ]),
