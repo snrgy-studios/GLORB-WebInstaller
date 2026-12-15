@@ -28,6 +28,9 @@ FIRMWARE_OPTIONS = [
         ("GLORB 0.14.4-1.1", "bin/GLORB_0_14_4-1_1/manifest_gma_83.json"),
         ("GLORB 0.14.4-1.0", "bin/GLORB_0_14_4-1_0/manifest_gma_83.json"),
     ]),
+    ("Beta Builds", [
+        ("GLORB 16.0.1-2.0-b0 (Beta)", "bin/GLORB_16_0_1-2_0-b0/manifest.json"),
+    ]),
     ("Pre-production Units", [
         ("GLORB 0.14.4-1.1 (sph_81)", "bin/GLORB_0_14_4-1_1/manifest_sph_81.json"),
         ("GLORB 0.14.4-1.0 (sph_81)", "bin/GLORB_0_14_4-1_0/manifest_sph_81.json"),
